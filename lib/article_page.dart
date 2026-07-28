@@ -13,6 +13,8 @@ class ArticlePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Center(child: Text("demo data"));
+    return const SingleChildScrollView(
+      child: Column(children: [Text("demo data")]),
+    );
   }
 }
