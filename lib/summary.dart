@@ -28,12 +28,12 @@ class Summary {
   static Summary fromJson(Map<String, Object?> json) {
     return switch (json) {
       {
-        'titles': Map<String, Object?> titles,
-        'pageId': final int pageId,
+        'titles': final Map<String, Object?> titles,
+        'pageid': final int pageId,
         'extract': final String extract,
-        'extractHtml': final String extractHtml,
+        'extract_html': final String extractHtml,
         'thumbnail': final Map<String, Object?> thumbnail,
-        'originalImage': final Map<String, Object?> originalImage,
+        'originalimage': final Map<String, Object?> originalImage,
         'lang': final String lang,
         'dir': final String dir,
         'description': final String description,
@@ -55,10 +55,10 @@ class Summary {
           url: url,
         ),
       {
-        'titles': Map<String, Object?> titles,
-        'pageId': final int pageId,
+        'titles': final Map<String, Object?> titles,
+        'pageid': final int pageId,
         'extract': final String extract,
-        'extractHtml': final String extractHtml,
+        'extract_html': final String extractHtml,
         'lang': final String lang,
         'dir': final String dir,
         'description': final String description,
@@ -78,10 +78,10 @@ class Summary {
           url: url,
         ),
       {
-        'titles': Map<String, Object?> titles,
-        'pageId': final int pageId,
+        'titles': final Map<String, Object?> titles,
+        'pageid': final int pageId,
         'extract': final String extract,
-        'extractHtml': final String extractHtml,
+        'extract_html': final String extractHtml,
         'lang': final String lang,
         'dir': final String dir,
         'content_urls': {
