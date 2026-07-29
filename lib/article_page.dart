@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:wikipedia_reader/article_widget.dart';
 import 'package:wikipedia_reader/summary.dart';
 
 class ArticlePage extends StatelessWidget {
@@ -13,8 +14,16 @@ class ArticlePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const SingleChildScrollView(
-      child: Column(children: [Text("demo data")]),
+    return SingleChildScrollView(
+      child: Column(
+        children: [
+          ArticleWidget(summary: summary),
+          ElevatedButton(
+            onPressed: nextArticleCallBack,
+            child: Text("Next Random Article"),
+          ),
+        ],
+      ),
     );
   }
 }

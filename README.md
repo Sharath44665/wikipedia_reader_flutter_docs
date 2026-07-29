@@ -1,3 +1,3 @@
 # wikipedia_reader
 
-A new Flutter project.
+![wiki reader](./img/Screenshot_1785318113.png)
